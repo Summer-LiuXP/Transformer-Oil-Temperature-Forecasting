@@ -1,0 +1,64 @@
+dataset,scope,model,n_runs,train_target_range,RMSE_mean,NRMSE_mean,NRMSE_std,source_file
+ETTh1,primary,Persistence,1,50.0869979858,2.2370241906,0.0446627723871,0,metrics_by_dataset_seed.csv
+ETTh1,primary,Residual Ridge-ARX (gated),1,50.0869979858,2.24322177545,0.0447865087879,0,metrics_by_dataset_seed.csv
+ETTh1,primary,DLinear-style residual (gated),1,50.0869979858,2.21091161922,0.0441414280776,0,metrics_by_dataset_seed.csv
+ETTh1,primary,Delayed online SGD residual,1,50.0869979858,2.24322177545,0.0447865087879,0,metrics_by_dataset_seed.csv
+ETTh1,primary,Delayed fast-slow residual,1,50.0869979858,2.24322177545,0.0447865087879,0,metrics_by_dataset_seed.csv
+ETTh1,primary,Static RPA observer (gated),20,50.0869979858,2.21564992279,0.0442360295464,0.000394197635907,metrics_by_dataset_seed.csv
+ETTh1,primary,Static RPA observer (ungated),20,50.0869979858,2.69751116819,0.053856515197,0.00164190574068,metrics_by_dataset_seed.csv
+ETTh1,primary,AE-RPA observer (gated),20,50.0869979858,2.2256293402,0.0444352712221,0.000305849782499,metrics_by_dataset_seed.csv
+ETTh1,primary,AE-RPA observer (lambda=1),20,50.0869979858,2.42165413698,0.0483489575012,0.00102879738128,metrics_by_dataset_seed.csv
+ETTh2,primary,Persistence,1,58.8769989014,4.76575807479,0.0809443104051,0,metrics_by_dataset_seed.csv
+ETTh2,primary,Residual Ridge-ARX (gated),1,58.8769989014,4.39252818933,0.0746051645174,0,metrics_by_dataset_seed.csv
+ETTh2,primary,DLinear-style residual (gated),1,58.8769989014,4.43198944508,0.0752753966367,0,metrics_by_dataset_seed.csv
+ETTh2,primary,Delayed online SGD residual,1,58.8769989014,4.39252818933,0.0746051645174,0,metrics_by_dataset_seed.csv
+ETTh2,primary,Delayed fast-slow residual,1,58.8769989014,4.39252818933,0.0746051645174,0,metrics_by_dataset_seed.csv
+ETTh2,primary,Static RPA observer (gated),20,58.8769989014,4.51393211983,0.0766671570232,0.000575526761842,metrics_by_dataset_seed.csv
+ETTh2,primary,Static RPA observer (ungated),20,58.8769989014,4.54464940903,0.0771888767062,0.000763794351113,metrics_by_dataset_seed.csv
+ETTh2,primary,AE-RPA observer (gated),20,58.8769989014,4.65760820087,0.0791074322364,0.00107368969875,metrics_by_dataset_seed.csv
+ETTh2,primary,AE-RPA observer (lambda=1),20,58.8769989014,4.67285067195,0.0793663189216,0.00139803999376,metrics_by_dataset_seed.csv
+ETTm1,primary,Persistence,1,49.5950012207,2.24342944477,0.04523499122,0,metrics_by_dataset_seed.csv
+ETTm1,primary,Residual Ridge-ARX (gated),1,49.5950012207,2.24886335697,0.0453445569436,0,metrics_by_dataset_seed.csv
+ETTm1,primary,DLinear-style residual (gated),1,49.5950012207,2.2425266767,0.0452167884162,0,metrics_by_dataset_seed.csv
+ETTm1,primary,Delayed online SGD residual,1,49.5950012207,2.24886335697,0.0453445569436,0,metrics_by_dataset_seed.csv
+ETTm1,primary,Delayed fast-slow residual,1,49.5950012207,2.24886335697,0.0453445569436,0,metrics_by_dataset_seed.csv
+ETTm1,primary,Static RPA observer (gated),20,49.5950012207,2.23155941791,0.0449956520411,0.00041187859603,metrics_by_dataset_seed.csv
+ETTm1,primary,Static RPA observer (ungated),20,49.5950012207,2.76987834589,0.0558499501504,0.00175613419686,metrics_by_dataset_seed.csv
+ETTm1,primary,AE-RPA observer (gated),20,49.5950012207,2.22950783383,0.0449542852898,0.000316131135473,metrics_by_dataset_seed.csv
+ETTm1,primary,AE-RPA observer (lambda=1),20,49.5950012207,2.4009439657,0.0484110072911,0.00101871288928,metrics_by_dataset_seed.csv
+ETTSwitch,primary,Persistence,1,50.0869979858,4.51458601565,0.0901348892366,0,metrics_by_dataset_seed.csv
+ETTSwitch,primary,Residual Ridge-ARX (gated),1,50.0869979858,4.6829944574,0.0934972077728,0,metrics_by_dataset_seed.csv
+ETTSwitch,primary,DLinear-style residual (gated),1,50.0869979858,4.64613872716,0.0927613734901,0,metrics_by_dataset_seed.csv
+ETTSwitch,primary,Delayed online SGD residual,1,50.0869979858,4.68328240436,0.0935029567091,0,metrics_by_dataset_seed.csv
+ETTSwitch,primary,Delayed fast-slow residual,1,50.0869979858,4.68328240436,0.0935029567091,0,metrics_by_dataset_seed.csv
+ETTSwitch,primary,Static RPA observer (gated),20,50.0869979858,4.6396212375,0.0926312501064,0.00299877795805,metrics_by_dataset_seed.csv
+ETTSwitch,primary,Static RPA observer (ungated),20,50.0869979858,6.93590485112,0.138477152356,0.0322814910129,metrics_by_dataset_seed.csv
+ETTSwitch,primary,AE-RPA observer (gated),20,50.0869979858,4.53304600593,0.0905034477652,0.000592895630021,metrics_by_dataset_seed.csv
+ETTSwitch,primary,AE-RPA observer (lambda=1),20,50.0869979858,5.41357963486,0.108083531706,0.00501574185992,metrics_by_dataset_seed.csv
+ControlledDrift,primary,Persistence,1,11.8965530396,1.25602253615,0.105578694263,0,metrics_by_dataset_seed.csv
+ControlledDrift,primary,Residual Ridge-ARX (gated),1,11.8965530396,2.08420127591,0.175193711067,0,metrics_by_dataset_seed.csv
+ControlledDrift,primary,DLinear-style residual (gated),1,11.8965530396,1.97367056273,0.16590272461,0,metrics_by_dataset_seed.csv
+ControlledDrift,primary,Delayed online SGD residual,1,11.8965530396,1.28471965389,0.107990915487,0,metrics_by_dataset_seed.csv
+ControlledDrift,primary,Delayed fast-slow residual,1,11.8965530396,1.27691694589,0.107335035758,0,metrics_by_dataset_seed.csv
+ControlledDrift,primary,Static RPA observer (gated),20,11.8965530396,1.30431848885,0.109638353607,0.00643784310187,metrics_by_dataset_seed.csv
+ControlledDrift,primary,Static RPA observer (ungated),20,11.8965530396,1.30672409497,0.109840563954,0.00641777522396,metrics_by_dataset_seed.csv
+ControlledDrift,primary,AE-RPA observer (gated),20,11.8965530396,1.27259383881,0.106971644188,0.00402113944045,metrics_by_dataset_seed.csv
+ControlledDrift,primary,AE-RPA observer (lambda=1),20,11.8965530396,1.27404588481,0.107093700215,0.00393961659286,metrics_by_dataset_seed.csv
+ETTSwitch,matched_controls,AE-RPA combined,20,50.0869979858,4.53304600593,0.0905034477652,0.000592895630021,adaptation_controls_by_dataset_seed.csv
+ETTSwitch,matched_controls,Local-update-only,20,50.0869979858,4.53087658534,0.0904601347165,0.000580700211547,adaptation_controls_by_dataset_seed.csv
+ETTSwitch,matched_controls,Periodic-refresh-only,20,50.0869979858,4.53133174335,0.090469222065,0.000580872493173,adaptation_controls_by_dataset_seed.csv
+ETTSwitch,matched_controls,Drift-refresh-only,20,50.0869979858,4.53917820068,0.0906258786354,0.000547176783715,adaptation_controls_by_dataset_seed.csv
+ControlledDrift,matched_controls,AE-RPA combined,20,11.8965530396,1.27259383881,0.106971644188,0.00402113944045,adaptation_controls_by_dataset_seed.csv
+ControlledDrift,matched_controls,Local-update-only,20,11.8965530396,1.27261214582,0.106973183038,0.00402287896752,adaptation_controls_by_dataset_seed.csv
+ControlledDrift,matched_controls,Periodic-refresh-only,20,11.8965530396,1.27252649418,0.106965983335,0.00402274420104,adaptation_controls_by_dataset_seed.csv
+ControlledDrift,matched_controls,Drift-refresh-only,20,11.8965530396,1.27344067387,0.107042827417,0.00402445794887,adaptation_controls_by_dataset_seed.csv
+IrregularDrift,irregular_matched,Static RPA (gated),100,11.8965530396,1.37282861549,0.115397175209,0.00898987379854,irregular_drift_metrics.csv
+IrregularDrift,irregular_matched,AE-RPA combined,100,11.8965530396,1.31289884025,0.110359600456,0.00610375175376,irregular_drift_metrics.csv
+IrregularDrift,irregular_matched,Local-update-only,100,11.8965530396,1.31222536995,0.110302989915,0.00606372058095,irregular_drift_metrics.csv
+IrregularDrift,irregular_matched,Periodic-refresh-only,100,11.8965530396,1.31190191687,0.110275801109,0.00607312397388,irregular_drift_metrics.csv
+IrregularDrift,irregular_matched,Drift-refresh-only,100,11.8965530396,1.31290819548,0.110360386838,0.00614688756172,irregular_drift_metrics.csv
+IrregularDrift,irregular_natural,Static RPA (gated),100,11.8965530396,1.37282861549,0.115397175209,0.00898987379854,followup_natural_metrics.csv
+IrregularDrift,irregular_natural,Local-update-only,100,11.8965530396,1.31383503129,0.110438294767,0.00609412384626,followup_natural_metrics.csv
+IrregularDrift,irregular_natural,Periodic-refresh-only,100,11.8965530396,1.31331336383,0.110394444463,0.00610126352421,followup_natural_metrics.csv
+IrregularDrift,irregular_natural,Drift-refresh-only,100,11.8965530396,1.31340671862,0.110402291677,0.00609529929923,followup_natural_metrics.csv
+IrregularDrift,irregular_natural,AE-RPA combined,100,11.8965530396,1.31289884025,0.110359600456,0.00610375175376,followup_natural_metrics.csv
