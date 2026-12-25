@@ -1,4 +1,4 @@
-# Inventions supplementary
+# Supplementary
 
 This package contains forecasting experiments and their validation, detection and resource analyses. The final reproduction step
 is `python run_validation_and_detection_checks.py`; it can also be run directly against the
